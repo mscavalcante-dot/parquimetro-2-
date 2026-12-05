@@ -1,0 +1,101 @@
+body {
+    background-color: #1A1B4B;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    button {
+        background-color: #439BFF;
+        border-color: #439BFF;
+    }
+}
+
+header {
+    color: #F6A402;
+}
+
+.page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.parking-container {
+    width: 90%;
+    max-width: 500px;
+    margin: 0;
+    background-color: #2A2975;
+    border-radius: 10px;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+
+}
+
+p {
+    color: #3E4492;
+}
+
+label{
+    color: #F6A402;
+}
+
+.payment-section {
+    h2{
+        color: #439BFF;
+    };
+
+}
+
+.resultSection {
+    h2{
+        color: #439BFF;
+    }
+    p{
+        color: #F6A402;
+    }
+}
+
+.timerSection {
+    width: 90%;
+    max-width: 500px;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #2A2975;
+    border-radius: 10px;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.25);
+
+    h2{
+        color: #439BFF;
+    }
+
+    p {
+        color: #F6A402;
+    }
+}
+
+.message {
+    color: #F6A402;
+    font-weight: bold;
+}
+
+.expiredPopup {
+    background-color: #2A2975;
+    color: #F6A402;
+    border: 2px solid #439BFF;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.expiredPopup::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
