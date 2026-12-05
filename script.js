@@ -4,7 +4,7 @@ class ParkingMeter {
     #rates = [
         { price: 300, minutes: 120 },
         { price: 175, minutes: 60 },
-        { price: 100, minutes: 0.1 }
+        { price: 100, minutes: 30 }
     ];
 
     processPayment(amount) {
